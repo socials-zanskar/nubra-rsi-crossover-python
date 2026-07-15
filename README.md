@@ -1,4 +1,4 @@
-# RSI Crossover Strategy — Nubra Python SDK Example
+# RSI Crossover Strategy Nubra Python SDK Example
 
 A minimal, end-to-end example of an algorithmic trading strategy built on the
 [Nubra Python SDK](https://pypi.org/project/nubra-sdk/) (`nubra-sdk`), Nubra's
